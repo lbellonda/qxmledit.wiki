@@ -11,9 +11,12 @@ The sessions help organize a timeline.
 Sessions last until explicitly deactivated.
 
 ## User Interface
-Toolbar: Activate Session toggle, show/hide panel
-Tray icon: session indicator. Menu opens session details.
-Widget in the status bar: indicates the session name and activity. Context menu opens the details
+* Toolbar: 
+ * Activate Session toggle, show/hide panel
+* Tray icon: 
+ * Session indicator. Menu opens session details.
+* Widget in the status bar: 
+ * indicates the session name and activity. Context menu opens the details
 
 ### Panel
 Session/Chronology
