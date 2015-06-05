@@ -1,8 +1,12 @@
-QXmlEdit is a simple XML editor written in qt4. Its main features are unusual data visualization modes, nice XML manipulation and presentation and it is multi platform. It can split very big XML files into fragments, and compare XML files. It is one of the few graphical Open Source XSD viewers.
+QXmlEdit is a simple XML editor written in qt4/qt5. Its main features are unusual data visualization modes, nice XML manipulation and presentation and it is multi platform. It can split very big XML files into fragments, and compare XML files. It is one of the few graphical Open Source XSD viewers.
 
 Notably QXmlEdit can split very huge XML files with a set of configurable parameters and output options as shown in this tutorial.
 
 Latest release is 0.8.14, and its main new feature is a data anonymization tool.
+
+## QXmlEdit site
+
+http://qxmledit.org
 
 ## Get QXmlEdit
 
@@ -10,8 +14,8 @@ Download page is on SourceForge.net: https://sourceforge.net/projects/qxmledit/f
 
 ### New tutorials:
 
-*     How to use the data anonymization feature (PDF) http://qxmledit.googlecode.com/svn/wiki/tutorials/anonymizing.pdf
-*     How to use xslt edit mode (PDF) http://qxmledit.googlecode.com/svn/wiki/tutorials/xsltmode.pdf
+*     How to use the data anonymization feature (PDF) http://http://qxmledit.org/tutorials/anonymizing.pdf
+*     How to use xslt edit mode (PDF) http://qxmledit.org/tutorials/xsltmode.pdf
 
 ### Main features:
 
@@ -35,12 +39,12 @@ Download page is on SourceForge.net: https://sourceforge.net/projects/qxmledit/f
 
 ### Some tutorials
 
-*     How to analyze graphically relations between XML elements (PDF) http://qxmledit.googlecode.com/svn/wiki/tutorials/relations.pdf
-*     How to split XML files (PDF) http://qxmledit.googlecode.com/svn/wiki/tutorials/splitFiles.pdf
+*     How to analyze graphically relations between XML elements (PDF) http://qxmledit.org/tutorials/relations.pdf
+*     How to split XML files (PDF) http://qxmledit.org/tutorials/splitFiles.pdf
 *     How to play with visualization options http://lbell.wordpress.com/2010/12/22/explore-a-xml-file-structure-with-qxmledit/
 *     How to generate Flex code from Balsamiq source file http://lbell.wordpress.com/2010/09/24/generate-flex-code-from-balsamiq-mockup-sources/
-*     View XML structure (PDF) http://qxmledit.googlecode.com/svn/wiki/tutorials/hideLeaves.pdf
+*     View XML structure (PDF) http://qxmledit.org/tutorials/hideLeaves.pdf
 
 ## Requirements
 
-QT libraries version 4.7 or higher are required. QT 5 is supported.
+QT libraries version 4.8 or higher are required. QT 5 is supported.
