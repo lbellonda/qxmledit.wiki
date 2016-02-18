@@ -1,8 +1,7 @@
 QXmlEdit is a simple XML editor written in qt4/qt5. Its main features are unusual data visualization modes, nice XML manipulation and presentation and it is multi platform. It can split very big XML files into fragments, and compare XML files. It is one of the few graphical Open Source XSD viewers.
 
-Notably QXmlEdit can split very huge XML files with a set of configurable parameters and output options as shown in this tutorial.
+Notably QXmlEdit can split very huge XML files with a set of configurable parameters and output options.
 
-Latest release is 0.8.14, and its main new feature is a data anonymization tool.
 
 ## QXmlEdit site
 
