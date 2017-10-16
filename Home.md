@@ -47,3 +47,7 @@ Download page is on SourceForge.net: https://sourceforge.net/projects/qxmledit/f
 ## Requirements
 
 QT libraries version 4.8 or higher are required. QT 5 is supported.
+
+## Roadmap
+
+See [Roadmap](Roadmap).
