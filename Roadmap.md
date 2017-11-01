@@ -12,4 +12,4 @@ A sample of the current generated report is visible at the following links; the 
 * [complete report in HTML format for Apache FOP with outline view diagram](files/complete_fop.html "FOP XSD"),
 * [complete report in PDF for Apache Maven POM](files/complete_maven.pdf "Maven XSD").
 
-The devel branch for the feature is 167-betterxsddoc (not yet pushed).
+The devel branch for the feature is 167-betterxsddoc.
